@@ -95,7 +95,7 @@ body {
 }
 
 .btn-minimal:hover {
-    background-color: var(--text-main);
+    background-color: #25D366;
     color: var(--bg-color);
 }
 
