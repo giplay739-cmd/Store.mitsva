@@ -97,6 +97,7 @@ body {
 .btn-minimal:hover {
     background-color: #25D366;
     color: var(--bg-color);
+    border: 1px solid white;
 }
 
 .btn-primary {
